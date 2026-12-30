@@ -1,0 +1,13 @@
+release: Schafkopf-Akademie v2.0
+
+- Promote the tested v1.3-beta.8 interface to a Public v2.0 release candidate.
+- Preserve Wirtshaus Classic header, compact game views, training and lessons.
+- Remove Beta branding from app title, artwork and icon.
+- Retain Settings, manual update check, import and export.
+- Use independent Public localStorage key and service-worker cache.
+- Include all PWA assets and the header artwork for offline caching.
+- Keep core game and training algorithms unchanged.
+- Pass syntax, archive, asset, version and structural regression checks.
+
+Release caution: A real iPhone Safari/PWA end-to-end test is still required.
+Public progress from an older deployment is not automatically migrated to the new storage key.
